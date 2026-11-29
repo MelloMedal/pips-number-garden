@@ -66,6 +66,8 @@ Without a key the app still runs (control only), which is handy for a quick look
 
 Open the app, tap **Grown-ups**, answer the gate question, and use **Run simulation** to create N fake anonymous kids. Each is exposed to the experiment and "taps Play next" at a probability **we assume** for its version (`ASSUMED_RATES` in `src/simulate.js`).
 
+The 300 simulated users in our results were sent by `scripts/send-traffic.mjs` (run `node scripts/send-traffic.mjs . 300` from the project folder; it reads the key from `.env`). The in-app button does the same thing from the browser.
+
 > ⚠️ **Honesty note:** simulated numbers prove the pipeline end to end (flag → exposure → event → warehouse → results). The conversion rates are **our assumptions, not findings about real children.** Any result shown from simulation is labelled as such in the demo.
 
 Real plays from friends and family are also recorded through the same path.
