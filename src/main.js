@@ -160,7 +160,7 @@ function showGrownups() {
     el(
       'p',
       {},
-      `Creates fake anonymous kids who "tap Play next" at assumed rates (control ${ASSUMED_RATES.control * 100}%, mascot ${ASSUMED_RATES.mascot * 100}%, streak ${ASSUMED_RATES.streak * 100}%). These rates are our assumptions, used only to prove the pipeline works.`,
+      `Creates fake anonymous kids who "tap Play next" at assumed rates (control ${Math.round(ASSUMED_RATES.control * 100)}%, mascot ${Math.round(ASSUMED_RATES.mascot * 100)}%, streak ${Math.round(ASSUMED_RATES.streak * 100)}%). These rates are our assumptions, used only to prove the pipeline works.`,
     ),
     el('label', { htmlFor: 'sim-count' }, 'How many kids: '),
     count,
