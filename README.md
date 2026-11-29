@@ -76,7 +76,19 @@ Flagsmith shows, per variation: exposures, conversion rate, lift vs control, 95%
 
 ## Results
 
-> _Fill in after the run: exposures per variation, conversion rates, lift, win probability, and a screenshot of the Flagsmith results page. State clearly which numbers are simulated._
+Experiment 3080 in Flagsmith Cloud (project pips-number-garden, Development environment). Results refreshed 9:23 PM IST on 29 Nov 2026. **Not final.**
+
+> ⚠️ **These are simulated users, not real children.** 300 fake anonymous users were sent by script at conversion rates we chose ourselves (control 55%, mascot 70%, streak 62%). They show that flag → exposure → event → warehouse → results works end to end, and that Flagsmith's counts match what we sent.
+
+| Variation | Users who saw it | Tapped "Play next" | Rate | Lift vs control | 95% credible interval | Chance to beat control |
+|---|---|---|---|---|---|---|
+| control | 103 | 53 | 51.5% | n/a | n/a | n/a |
+| mascot | 98 | 73 | 74.5% | +44.8% | +12.7% to +76.8% | 99.7% |
+| streak | 99 | 63 | 63.6% | +23.7% | −6.1% to +53.4% | 94.0% |
+
+By the rule above, mascot clears the 95% bar on this simulated data. Streak does not: its interval crosses zero, so it is inconclusive. This ranking only reflects the rates we put into the script. It is not evidence about what real children prefer.
+
+Experiment setup in Flagsmith: flag `celebration_style`, metric "Next round clicked" (event `next_round_clicked`), split control 34% / mascot 33% / streak 33%.
 
 ## Project layout
 
